@@ -1,5 +1,13 @@
-_This page discuss features from version 1.1 and forward._  
-[[Simpler rules with SlashRules|Rules#simpler-rules-with-slashrule]]
+_This page discuss features from version 1.1 and forward._ 
+* [[Basic usage|Rules#basic-usage]]
+* [[Generating from a range with RangeRule|Rules#generating-from-a-range-with-rangerule]]
+* [[Repeat a rule with the QuantityRule|Rules#repeat-a-rule-with-the-quantityrule]]
+* [[Simpler rules with SlashRules|Rules#simpler-rules-with-slashrule]]
+* [[Exclude characters with the exclusion token|Rules#exclude-characters-with-the-exclusion-token]]
+  * [[Basic usage|Rules#basic-usage-1]]
+  * [[Usage within ranges|Rules#usage-within-range]]
+  * [[Combination with SlashRule |Rules#combination-with-slashrule]]
+
 # How to build a rule 
 A rule is a simpler regular expression. Some regex features are included, some not. Think of it this way: I want to generate something, not parse something.  
   
