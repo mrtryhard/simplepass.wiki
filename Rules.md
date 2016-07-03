@@ -1,5 +1,5 @@
 _This page discuss features from version 1.1 and forward._  
-[[Simpler rules with SlashRules|simpler-rules-with-slashrule]]
+[[Simpler rules with SlashRules|Rules#simpler-rules-with-slashrule]]
 # How to build a rule 
 A rule is a simpler regular expression. Some regex features are included, some not. Think of it this way: I want to generate something, not parse something.  
   
