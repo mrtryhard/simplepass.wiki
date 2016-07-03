@@ -21,5 +21,5 @@ Enhancement: something that exists, but could add some cool stuff to it (e.g. `-
 1. Report with label 
 2. Development
 3. Label `to-review` is added once the enhancement is ready. 
-4. Once it passed review, its label becomes `ready`. 
-5. Once merged and release is rolled, the issue gets closed, its label `ready` removed. 
+4. Once it passed review, its label becomes `ready` and the issue is closed. 
+5. Once merged and release is rolled, its label `ready` removed.
