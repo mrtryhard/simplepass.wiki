@@ -5,7 +5,7 @@ _This page discuss features from version 1.1 and forward._
 
 ## Using RuleExecutorBuilder 
 Using RuleExecutorBuilder you will be able to easily use simplepass within your app, if you need to. 
-The RuleExecutorBuilder exposes an easy to use interface, with several kind of methods.
+The RuleExecutorBuilder exposes an easy to use interface, with several kind of methods, which all support chaining.
 * `add*` methods, which allows a set of characters within the rules. 
 * `remove*` methods, which disallows a set of characters within the rules. 
 * `fromRule`, which **overrides** anything that was set before. 
