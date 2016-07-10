@@ -1,7 +1,8 @@
 SimplePass Wiki. 
 
 ### General Usage
+* [[Using rules|Rules]]
 * [[Interfacing into code|Interfacing-into-code]]
 
 ### Issues Processing
-* [[https://github.com/mrtryhard/simplepass/wiki/Issues-Labels-Usage]]
+* [[Issues Labels Usage|Issues-Labels-Usage]]
