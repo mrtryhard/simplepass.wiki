@@ -20,3 +20,16 @@ RuleExecutorBuilder reb;
 reb.addAscii().addDigits().addSpecials();   // Allows chaining.
 std::string result = reb.getExecutor().executeAll();
 ```
+
+## Using RuleExecutor Directly
+The RuleExecutorBuilder builds basic rules with the following form: `[a-zA-Z0-9]{20}`. While this does the job pretty easily, one might want to pass raw rules directly. The only way to create a custom rule with RuleExecutor is with its constructor. 
+
+Its interface only possesses two (2) public functions:
+* `isError`, which returns `true` if there was an error within the rule (not telling what). 
+* `executeAll`, which returns the result from the raw rule. 
+
+### Example 
+``` 
+RuleExecutor re("^a[a-z]{10}bX\w{5}[0-9a-z]{4} .{6}\."); // Impossible rule with RuleExecutorBuilder. 
+std::string result = re.executeAll();
+```
