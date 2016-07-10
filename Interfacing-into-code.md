@@ -1,7 +1,8 @@
 _This page discuss features from version 1.1 and forward._ 
 * [[Using RuleExecutorBuilder|Interfacing-into-code#basic-usage]]
   * [[Example|Interfacing-into-code#example]]
-
+* [[Using RuleExecutor Directly|Interfacing-into-code#using-ruleexecutor-directly]]
+  * [[Example|Interfacing-into-code#example-1]]
 
 ## Using RuleExecutorBuilder 
 Using RuleExecutorBuilder you will be able to easily use simplepass within your app, if you need to. 
